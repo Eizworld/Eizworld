@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="252" viewBox="0 0 880 252" role="img">
+<style>
+  text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .sq { animation: build 9s ease-in-out infinite backwards; }
+  .fade { animation: fadein 9s ease-in-out infinite backwards; }
+  @keyframes build {
+    0% { opacity: .07; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { opacity: .07; }
+  }
+  @keyframes fadein {
+    0% { opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { opacity: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect width="880" height="252" rx="12" fill="#0d1117" stroke="#21262d"/>
+<g class="fade" style="animation-delay:0.0s"><rect x="36" y="34" width="11" height="11" rx="2" fill="#ff3b30"/><text x="56" y="45" font-size="17" font-weight="700" fill="#e6edf3">about</text><text class="mono" x="114" y="45" font-size="13" fill="#8b949e">git log --graph</text></g>
+<line x1="47" y1="84" x2="47" y2="210" stroke="#e8261c" stroke-width="2.5"/>
+<g class="fade" style="animation-delay:0.30s"><rect x="41" y="81" width="12" height="12" rx="3" fill="#ff3b30"/><text class="mono" x="70" y="92" font-size="14" fill="#ff3b30">HEAD</text><text x="128" y="92" font-size="16" fill="#e6edf3">shipping TCP HOST — free Python bot hosting</text><text class="mono" x="844" y="92" text-anchor="end" font-size="13" fill="#8b949e">now</text></g>
+<g class="fade" style="animation-delay:0.65s"><rect x="41" y="123" width="12" height="12" rx="3" fill="#c40f14"/><text class="mono" x="70" y="134" font-size="14" fill="#ff3b30">2026</text><text x="128" y="134" font-size="16" fill="#e6edf3">built German Books Library — 582 books, searchable</text></g>
+<g class="fade" style="animation-delay:1.00s"><rect x="41" y="165" width="12" height="12" rx="3" fill="#c40f14"/><text class="mono" x="70" y="176" font-size="14" fill="#ff3b30">2026</text><text x="128" y="176" font-size="16" fill="#e6edf3">building bots, tools &amp; web apps in Python + TypeScript</text></g>
+<g class="fade" style="animation-delay:1.35s"><rect x="41" y="207" width="12" height="12" rx="3" fill="#c40f14"/><text class="mono" x="70" y="218" font-size="14" fill="#ff3b30">init</text><text x="128" y="218" font-size="16" fill="#e6edf3">Eiz World on GitHub</text><text class="mono" x="844" y="218" text-anchor="end" font-size="13" fill="#8b949e">2024</text></g>
+</svg>

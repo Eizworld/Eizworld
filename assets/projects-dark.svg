@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="296" viewBox="0 0 880 296" role="img">
+<style>
+  text { font-family: -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+  .sq { animation: build 9s ease-in-out infinite backwards; }
+  .fade { animation: fadein 9s ease-in-out infinite backwards; }
+  @keyframes build {
+    0% { opacity: .07; } 12% { opacity: 1; } 88% { opacity: 1; } 100% { opacity: .07; }
+  }
+  @keyframes fadein {
+    0% { opacity: 0; } 10% { opacity: 1; } 90% { opacity: 1; } 100% { opacity: 0; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+</style>
+<rect width="880" height="296" rx="12" fill="#0d1117" stroke="#21262d"/>
+<g class="fade" style="animation-delay:0.0s"><rect x="36" y="34" width="11" height="11" rx="2" fill="#ff3b30"/><text x="56" y="45" font-size="17" font-weight="700" fill="#e6edf3">projects</text><text class="mono" x="144" y="45" font-size="13" fill="#8b949e">gh repo list --pinned</text></g>
+<g class="fade" style="animation-delay:0.30s"><rect x="36" y="72" width="396" height="90" rx="10" fill="#161b22" stroke="#21262d"/><rect x="54" y="92" width="11" height="11" rx="2" fill="#ff3b30"/><text x="76" y="103" font-size="17" font-weight="700" fill="#e6edf3">TCP HOST</text><text x="54" y="128" font-size="14" fill="#8b949e">Free Python bot hosting panel</text><text class="mono" x="54" y="150" font-size="12.5" fill="#ff3b30">Python · Flask</text></g>
+<g class="fade" style="animation-delay:0.60s"><rect x="448" y="72" width="396" height="90" rx="10" fill="#161b22" stroke="#21262d"/><rect x="466" y="92" width="11" height="11" rx="2" fill="#ff3b30"/><text x="488" y="103" font-size="17" font-weight="700" fill="#e6edf3">German Books Library</text><text x="466" y="128" font-size="14" fill="#8b949e">582 German learning books, searchable</text><text class="mono" x="466" y="150" font-size="12.5" fill="#ff3b30">JavaScript · Cloudflare</text></g>
+<g class="fade" style="animation-delay:0.90s"><rect x="36" y="176" width="396" height="90" rx="10" fill="#161b22" stroke="#21262d"/><rect x="54" y="196" width="11" height="11" rx="2" fill="#ff3b30"/><text x="76" y="207" font-size="17" font-weight="700" fill="#e6edf3">StyloNick BD</text><text x="54" y="232" font-size="14" fill="#8b949e">Stylish name generator — 4,694 styles</text><text class="mono" x="54" y="254" font-size="12.5" fill="#ff3b30">JavaScript</text></g>
+<g class="fade" style="animation-delay:1.20s"><rect x="448" y="176" width="396" height="90" rx="10" fill="#161b22" stroke="#21262d"/><rect x="466" y="196" width="11" height="11" rx="2" fill="#ff3b30"/><text x="488" y="207" font-size="17" font-weight="700" fill="#e6edf3">FF Sensi Builder</text><text x="466" y="232" font-size="14" fill="#8b949e">Free Fire sensitivity presets</text><text class="mono" x="466" y="254" font-size="12.5" fill="#ff3b30">JavaScript</text></g>
+</svg>
