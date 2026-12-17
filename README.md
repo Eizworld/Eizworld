@@ -15,7 +15,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img alt="Stack: Python, TypeScript, JavaScript, Kotlin, Flask, HTML/CSS, Git, Vercel, Cloudflare, Netlify." src="assets/stack-dark.svg" width="880">
+  <img alt="Stack: Python, TypeScript, JavaScript, React, Next.js, Node.js, Kotlin, Flask, HTML/CSS, Vercel." src="assets/stack-dark.svg" width="880">
 </picture>
 
 <picture>
